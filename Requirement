@@ -1,0 +1,31 @@
+
+# ==========================================
+# Vision_QA - Metallic Surface Defect Inspection
+# Python Dependencies
+# ==========================================
+
+# Deep Learning Framework
+torch
+torchvision
+
+# Image Processing and Computer Vision
+opencv-python
+Pillow
+
+# Numerical Computing
+numpy
+
+# Interactive Web Interface
+gradio
+
+# ONNX Model Export and Validation
+onnx
+
+# ONNX Model Inference
+onnxruntime
+
+# Data Visualization (if used in notebook)
+matplotlib
+
+# Data Handling (if used in notebook)
+pandas
