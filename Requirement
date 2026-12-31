@@ -1,31 +1,121 @@
 
-# ==========================================
-# Vision_QA - Metallic Surface Defect Inspection
-# Python Dependencies
-# ==========================================
+# ============================================================
+# PROJECT: Vision_QA
+# Automated Metallic Surface Defect Inspection & Quality Grading
+# ============================================================
+#
+# Description:
+# Dependencies required for deep learning-based metallic
+# surface defect classification, image preprocessing,
+# explainable AI visualization, defect localization,
+# quality grading, and ONNX model inference.
+#
+# Environment: Python 3.x
+# Development Platform: Google Colab / Local Python Environment
+#
+# ============================================================
 
-# Deep Learning Framework
+
+# ------------------------------------------------------------
+# 1. DEEP LEARNING FRAMEWORK
+# ------------------------------------------------------------
+
+# PyTorch:
+# Main deep learning framework used for model development,
+# training, gradient computation, and model inference.
 torch
+
+# Torchvision:
+# Provides ResNet18 architecture, pretrained model utilities,
+# image transformations, and computer vision operations.
 torchvision
 
-# Image Processing and Computer Vision
+
+# ------------------------------------------------------------
+# 2. IMAGE PROCESSING AND COMPUTER VISION
+# ------------------------------------------------------------
+
+# OpenCV:
+# Used for metallic surface image preprocessing,
+# grayscale conversion, CLAHE contrast enhancement,
+# image resizing, thresholding, contour detection,
+# bounding-box generation, and visualization overlays.
 opencv-python
+
+# Pillow:
+# Provides image loading, conversion, and image handling
+# support for the inspection pipeline and Gradio interface.
 Pillow
 
-# Numerical Computing
+
+# ------------------------------------------------------------
+# 3. NUMERICAL COMPUTATION
+# ------------------------------------------------------------
+
+# NumPy:
+# Used for numerical operations, image arrays,
+# tensor preprocessing, normalization, activation-map
+# manipulation, and defect-area calculations.
 numpy
 
-# Interactive Web Interface
-gradio
 
-# ONNX Model Export and Validation
-onnx
+# ------------------------------------------------------------
+# 4. EXPLAINABLE AI AND VISUALIZATION
+# ------------------------------------------------------------
 
-# ONNX Model Inference
-onnxruntime
-
-# Data Visualization (if used in notebook)
+# Matplotlib:
+# Used for plotting, displaying inspection results,
+# visualizing heatmaps, and generating model-related figures.
 matplotlib
 
-# Data Handling (if used in notebook)
+
+# ------------------------------------------------------------
+# 5. INTERACTIVE APPLICATION INTERFACE
+# ------------------------------------------------------------
+
+# Gradio:
+# Used to build the interactive web-based inspection demo.
+# Allows users to upload metallic surface images and view
+# localization results, Grad-CAM heatmaps, and QA reports.
+gradio
+
+
+# ------------------------------------------------------------
+# 6. ONNX MODEL EXPORT AND VALIDATION
+# ------------------------------------------------------------
+
+# ONNX:
+# Used to export the trained PyTorch classification model
+# into the Open Neural Network Exchange format and validate
+# the exported computational graph.
+onnx
+
+# ONNX Runtime:
+# Used to load and execute the exported ONNX model
+# independently of the original PyTorch inference pipeline.
+onnxruntime
+
+
+# ------------------------------------------------------------
+# 7. DATA HANDLING (IF REQUIRED BY NOTEBOOK)
+# ------------------------------------------------------------
+
+# Pandas:
+# Used for structured data handling, tabular analysis,
+# and organizing experimental results when required.
 pandas
+
+
+# ============================================================
+# INSTALLATION
+# ============================================================
+#
+# Install dependencies using:
+#
+# pip install -r requirements.txt
+#
+# NOTE:
+# For GPU-enabled PyTorch execution, install the appropriate
+# PyTorch build according to the CUDA environment.
+#
+# ============================================================
