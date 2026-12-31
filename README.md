@@ -1,6 +1,6 @@
-# Vision-QA-Metallic-Surface-Defect-Inspection
-Deep learning-based metallic surface defect detection and quality grading using ResNet18, OpenCV and ONNX.
 # Vision_QA — Automated Metallic Surface Defect Inspection & Quality Grading
+Deep learning-based metallic surface defect detection and quality grading using ResNet18, OpenCV and ONNX.
+
 
 ## Overview
 
